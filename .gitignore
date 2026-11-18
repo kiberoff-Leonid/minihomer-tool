@@ -1,0 +1,22 @@
+# Build output
+**/bin/
+**/obj/
+.dotnet/
+.nuget/
+dist/
+Installer/out/
+Installer/Payload/
+release/
+release-offline/
+
+# Large prerequisites and generated installers (use GitHub Releases)
+prereq/
+*.zip
+*.exe
+*.msi
+*.pdb
+
+# IDE
+.vs/
+*.user
+*.suo

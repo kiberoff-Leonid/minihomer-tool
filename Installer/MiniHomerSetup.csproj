@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>MiniHomerSetup</AssemblyName>
+    <RootNamespace>MiniHomerSetup</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyTitle>miniHomer Tool — установщик</AssemblyTitle>
+    <Product>miniHomer Tool</Product>
+    <Company>miniHomer Tool</Company>
+    <Description>Установщик miniHomer Tool 1.0</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Management" />
+    <EmbeddedResource Include="Payload\MiniHomerTool.exe" LogicalName="Payload.MiniHomerTool.exe" />
+    <EmbeddedResource Include="Payload\MiniHomerTool.exe.config" LogicalName="Payload.MiniHomerTool.exe.config" />
+    <EmbeddedResource Include="Payload\README.md" LogicalName="Payload.README.md" />
+    <EmbeddedResource Include="Payload\SmartScreenOff.reg" LogicalName="Payload.SmartScreenOff.reg" />
+    <EmbeddedResource Include="Payload\SmartScreenOn.reg" LogicalName="Payload.SmartScreenOn.reg" />
+  </ItemGroup>
+</Project>
+

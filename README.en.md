@@ -8,6 +8,16 @@ OpenStreetMap / Esri map, lets you drag the pins or type coordinates, and import
 
 ![miniHomer Tool](screenshot.png)
 
+## Download
+
+Prebuilt binaries are in the **[Releases](https://github.com/kiberoff-Leonid/minihomer-tool/releases)** section:
+
+- **`miniHomer-Tool-1.0-Single-Setup.exe`** — one-file installer (.NET 4.8 and the PL2303 driver included);
+- **`miniHomer-Tool-1.0-Portable.zip`** — portable build containing `MiniHomerTool.exe`;
+- **`MiniHomerTool.exe`** — standalone executable (keep `MiniHomerTool.exe.config` next to it; .NET 4.8 required).
+
+The repository contains source code only: binaries are attached to the GitHub Release.
+
 ## Why this project exists
 
 The vendor's **nTrip** is tied to old Windows versions and stores waypoints in GDX projects.

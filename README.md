@@ -12,6 +12,16 @@
 
 ![miniHomer Tool](screenshot.png)
 
+## Скачать
+
+Готовые файлы лежат в разделе **[Releases](https://github.com/kiberoff-Leonid/minihomer-tool/releases)**:
+
+- **`miniHomer-Tool-1.0-Single-Setup.exe`** — установщик одним файлом (внутри .NET 4.8 и драйвер PL2303);
+- **`miniHomer-Tool-1.0-Portable.zip`** — портативная версия, внутри `MiniHomerTool.exe`;
+- **`MiniHomerTool.exe`** — отдельный исполняемый файл (рядом положите `MiniHomerTool.exe.config`; нужен .NET 4.8).
+
+В самом репозитории только исходники: exe и установщики не хранятся в Git, а приложены к релизу.
+
 ## Что умеет
 
 - **Пять слотов**: Дом, Машина, Лодка, Сердце, Бар — чтение всех сразу, запись изменённых.

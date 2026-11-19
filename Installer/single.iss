@@ -1,5 +1,5 @@
 ﻿#define AppName "miniHomer Tool"
-#define AppVersion "1.0"
+#define AppVersion "1.0.1"
 #define AppExe "MiniHomerTool.exe"
 #define NetInstaller "NDP48-x86-x64-AllOS-ENU.exe"
 #define DriverInstaller "PL23XX-M_LogoDriver_Setup_4900_20260306.exe"
@@ -92,4 +92,5 @@ begin
   if not IsNet48 then
     Result := 'NET Framework 4.8 не установлен. Перезагрузите компьютер и запустите установку снова.';
 end;
+
 

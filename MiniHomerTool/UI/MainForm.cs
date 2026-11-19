@@ -43,6 +43,8 @@ namespace MiniHomerTool.UI
         private FlatButton _btnWrite;
         private FlatButton _btnExport;
         private FlatButton _btnImport;
+        private Bitmap _iconSave;
+        private Bitmap _iconOpen;
 
         private ComboBox _cmbProvider;
         private Label _lblMapTitle;
@@ -226,12 +228,18 @@ namespace MiniHomerTool.UI
             };
             _btnWrite.Click += WriteClicked;
 
+            _iconSave = ShellIcons.Floppy(28);
+            _iconOpen = ShellIcons.OpenFolder(28);
+
             _btnExport = new FlatButton
             {
-                Text = "В файл…",
+                Text = "",
+                Image = _iconSave,
+                AccessibleName = "Сохранить в файл",
+                AccessibleDescription = "Сохранить пять точек в GPX",
                 Left = 428,
                 Top = 11,
-                Width = 100,
+                Width = 44,
                 Height = 34,
                 Ghost = true
             };
@@ -239,10 +247,13 @@ namespace MiniHomerTool.UI
 
             _btnImport = new FlatButton
             {
-                Text = "Из файла…",
-                Left = 540,
+                Text = "",
+                Image = _iconOpen,
+                AccessibleName = "Загрузить из файла",
+                AccessibleDescription = "Загрузить пять точек из GPX",
+                Left = 480,
                 Top = 11,
-                Width = 100,
+                Width = 44,
                 Height = 34,
                 Ghost = true
             };
@@ -252,7 +263,7 @@ namespace MiniHomerTool.UI
             {
                 Text = "порт и скорость — автоматически",
                 AutoSize = true,
-                Left = 652,
+                Left = 540,
                 Top = 20,
                 ForeColor = Ui.Muted,
                 Font = Ui.FontRegular(8.25f)
@@ -262,9 +273,9 @@ namespace MiniHomerTool.UI
             _tip.SetToolTip(_btnWrite,
                 "Записать в прибор изменённые метки (перетащенные на карте) или точку в выбранный слот");
             _tip.SetToolTip(_btnExport,
-                "Сохранить пять точек в GPX");
+                "Сохранить пять точек в GPX (дискета)");
             _tip.SetToolTip(_btnImport,
-                "Загрузить пять точек из GPX");
+                "Загрузить пять точек из GPX (открытая папка)");
 
             _lblMapTitle = new Label
             {
@@ -1396,6 +1407,21 @@ namespace MiniHomerTool.UI
         {
             _portTimer.Stop();
             SaveState();
+
+            if (_btnExport != null)
+                _btnExport.Image = null;
+            if (_btnImport != null)
+                _btnImport.Image = null;
+            if (_iconSave != null)
+            {
+                _iconSave.Dispose();
+                _iconSave = null;
+            }
+            if (_iconOpen != null)
+            {
+                _iconOpen.Dispose();
+                _iconOpen = null;
+            }
 
             try { _tiles.Dispose(); } catch { /* ignore */ }
 

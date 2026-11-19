@@ -222,9 +222,22 @@ namespace MiniHomerTool.UI
                 }
             }
 
-            TextRenderer.DrawText(g, Text, Font, rect, text,
-                TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter |
-                TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix);
+            if (Image != null && string.IsNullOrEmpty(Text))
+            {
+                int x = (Width - Image.Width) / 2;
+                int y = (Height - Image.Height) / 2;
+
+                if (Enabled)
+                    g.DrawImage(Image, x, y, Image.Width, Image.Height);
+                else
+                    ControlPaint.DrawImageDisabled(g, Image, x, y, fill);
+            }
+            else
+            {
+                TextRenderer.DrawText(g, Text, Font, rect, text,
+                    TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter |
+                    TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix);
+            }
         }
     }
 

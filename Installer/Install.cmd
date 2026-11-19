@@ -1,4 +1,4 @@
-@echo off
+﻿@echo off
 setlocal EnableExtensions
 chcp 65001 >nul
 cd /d "%~dp0"
@@ -36,7 +36,7 @@ if not "%CODE%"=="0" (
 )
 
 :setup
-start /wait "" "miniHomer-Tool-1.0.1-Single-Setup.exe"
+start /wait "" "miniHomer-Tool-1.0.1-Setup.exe"
 exit /b 0
 
 :reboot
@@ -45,3 +45,4 @@ echo .NET 4.8 установлен, но нужна перезагрузка.
 echo Перезагрузите компьютер и снова запустите установку.
 pause
 exit /b 3010
+

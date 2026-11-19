@@ -77,7 +77,8 @@ The installers are not code-signed, so SmartScreen may ask for confirmation:
    - click an empty slot to create a pin at the map center.
 3. Changed slots get the "modified" marker.
 4. Click **Write** and confirm. The app writes the slots to flash and verifies them by reading back.
-5. **To file…** saves the five points as GPX; **From file…** loads GPX. **Read** resets unsaved changes.
+5. The **floppy** button saves the five points as GPX; the **yellow open folder** button loads
+   GPX. **Read** resets unsaved changes.
 
 ## How it talks to the device
 

@@ -104,7 +104,7 @@ namespace MiniHomerTool.UI
 
         private void BuildWindow()
         {
-            Text = "miniHomer Tool v.1.0 — точки и карта";
+            Text = "miniHomer Tool v.1.0.1 — точки и карта";
             ClientSize = new Size(1280, 820);
             MinimumSize = new Size(1100, 720);
             StartPosition = FormStartPosition.CenterScreen;

@@ -36,7 +36,7 @@ if not "%CODE%"=="0" (
 )
 
 :setup
-start /wait "" "miniHomer-Tool-1.0-Setup.exe"
+start /wait "" "miniHomer-Tool-1.0.1-Single-Setup.exe"
 exit /b 0
 
 :reboot

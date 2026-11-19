@@ -1,4 +1,4 @@
-﻿#define AppName "miniHomer Tool"
+#define AppName "miniHomer Tool"
 #define AppVersion "1.0.1"
 #define AppExe "MiniHomerTool.exe"
 #define NetInstaller "NDP48-x86-x64-AllOS-ENU.exe"
@@ -14,7 +14,7 @@ DefaultDirName={autopf}\{#AppName}
 DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes
 OutputDir={#SrcDir}\dist
-OutputBaseFilename=miniHomer-Tool-1.0-Single-Setup
+OutputBaseFilename=miniHomer-Tool-1.0.1-Single-Setup
 SetupIconFile={#SrcDir}\MiniHomerTool\app.ico
 UninstallDisplayIcon={app}\{#AppExe}
 Compression=lzma2/fast

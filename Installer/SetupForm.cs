@@ -21,7 +21,7 @@ namespace MiniHomerSetup
 
         public SetupForm()
         {
-            Text = "Установка miniHomer Tool 1.0";
+            Text = "Установка miniHomer Tool 1.0.1";
             ClientSize = new Size(600, 540);
             StartPosition = FormStartPosition.CenterScreen;
             FormBorderStyle = FormBorderStyle.FixedSingle;

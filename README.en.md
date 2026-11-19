@@ -1,4 +1,4 @@
-# miniHomer Tool v1.0
+# miniHomer Tool v1.0.1
 
 [Русский](README.md) | **English**
 
@@ -12,8 +12,8 @@ OpenStreetMap / Esri map, lets you drag the pins or type coordinates, and import
 
 Prebuilt binaries are in the **[Releases](https://github.com/kiberoff-Leonid/minihomer-tool/releases)** section:
 
-- **`miniHomer-Tool-1.0-Single-Setup.exe`** — one-file installer (.NET 4.8 and the PL2303 driver included);
-- **`miniHomer-Tool-1.0-Portable.zip`** — portable build containing `MiniHomerTool.exe`;
+- **`miniHomer-Tool-1.0.1-Single-Setup.exe`** — one-file installer (.NET 4.8 and the PL2303 driver included);
+- **`miniHomer-Tool-1.0.1-Portable.zip`** — portable build containing `MiniHomerTool.exe`;
 - **`MiniHomerTool.exe`** — standalone executable (keep `MiniHomerTool.exe.config` next to it; .NET 4.8 required).
 
 The repository contains source code only: binaries are attached to the GitHub Release.
@@ -52,17 +52,17 @@ This tool talks to the device itself:
 
 ### Single-file installer
 
-`miniHomer-Tool-1.0-Single-Setup.exe` contains the app, the **.NET Framework 4.8 offline installer**
+`miniHomer-Tool-1.0.1-Single-Setup.exe` contains the app, the **.NET Framework 4.8 offline installer**
 and the **PL2303 driver**. Run it on a clean machine: if .NET 4.8 is missing, it is installed first.
 A driver task appears when the driver is not detected.
 
 ### Portable
 
-`miniHomer-Tool-1.0-Portable.zip` — unpack and run `MiniHomerTool.exe`; no installation required.
+`miniHomer-Tool-1.0.1-Portable.zip` — unpack and run `MiniHomerTool.exe`; no installation required.
 
 ### Offline folder
 
-`miniHomer-Tool-1.0-Offline-Dist.zip` — Setup, .NET 4.8, PL2303 driver and `Install.cmd` as
+`miniHomer-Tool-1.0.1-Offline-Dist.zip` — Setup, .NET 4.8, PL2303 driver and `Install.cmd` as
 separate files; useful when the machine has no internet access.
 
 The installers are not code-signed, so SmartScreen may ask for confirmation:

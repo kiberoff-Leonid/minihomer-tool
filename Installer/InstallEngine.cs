@@ -10,7 +10,7 @@ namespace MiniHomerSetup
     internal static class InstallEngine
     {
         public const string AppName = "miniHomer Tool";
-        public const string Version = "1.0";
+        public const string Version = "1.0.1";
         private const string UninstallKey =
             @"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\miniHomer Tool";
 
